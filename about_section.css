@@ -1,0 +1,178 @@
+.about {
+  padding: 50px 0px;
+}
+
+.about__container {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.about__left {}
+
+.about__image {
+  width: 24rem;
+}
+
+.about__image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about__contacts {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+  margin-top: 2.5rem;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.about__contact-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.about__contact-item img {
+  width: 1rem;
+  height: auto;
+}
+
+.about__contact-item span {
+  font-size: 1.25rem;
+  font-family: Lato, sans-serif;
+  font-weight: 300;
+}
+
+.about__right {}
+
+.about__description {
+  font-family: Lato, sans-serif;
+  font-size: 1.25rem;
+  margin: 0px;
+  line-height: 140%;
+  font-weight: 300;
+  margin: 0 0 2.5rem 0;
+
+}
+
+.about__description span {
+  font-size: 2.0rem;
+  font-family: Brooklyn, serif;
+}
+
+.about__profile {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: row;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 1rem;
+}
+
+.about__profile-left {
+  flex: 2;
+  width: 100%;
+}
+
+.about__profile-right {
+  flex: 3;
+  width: 100%;
+}
+
+.about__profile-item {
+  margin-bottom: 2.5rem;
+}
+
+.about__profile-heading {
+  margin: 0px;
+  font-size: 1.8rem;
+  font-family: Brooklyn, serif;
+  font-weight: 500;
+}
+
+.about__profile-content {
+  margin-top: 2rem;
+}
+
+.about__profile-title {
+  margin: 0px;
+  font-family: Lato, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.about__profile-title span {
+  font-size: 1rem;
+}
+
+.about__profile-description {
+  font-size: 1.2rem;
+  font-family: Lato, sans-serif;
+  font-weight: 300;
+  margin: 1.2rem 0 0 0;
+  line-height: 140%;
+
+}
+
+ul.about__profile-content {
+  margin: 2rem 0 0 0;
+  padding-left: 16px;
+  list-style-type: disc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+ul.about__profile-content li {
+  margin-bottom: 1rem;
+  width: 100%;
+  font-family: Lato, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 300;
+  line-height: 140%;
+}
+
+.about__profile-skill {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.about__profile-content img {}
+
+
+/* Tablet */
+@media (max-width: 991px) {
+  .about__profile {
+    flex-direction: column;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .about__container {
+    flex-direction: column;
+  }
+
+  .about__profile {
+    flex-direction: column;
+  }
+
+  .about__left {
+    width: 100%;
+  }
+
+  .about__image {
+    width: 100%;
+  }
+
+}

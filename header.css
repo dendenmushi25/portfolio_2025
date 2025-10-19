@@ -1,0 +1,189 @@
+header {
+  background-color: #201515;
+  padding: 10px 0px;
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 99;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__menu--mobile {
+  display: none;
+}
+
+.header__navigation--mobile {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #201515;
+  list-style-type: none;
+  padding: 60px 15px;
+  margin: 0px;
+  box-sizing: border-box;
+  display: none;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  z-index: 800;
+
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.header__navigation--mobile.active {
+  transform: translateX(0);
+}
+
+.header__navigation-item--mobile {
+  margin-top: 28px;
+}
+
+.header__close-button--mobile {
+  margin: 0px 0px 40px;
+}
+
+.header__navigation-item--mobile a {
+  font-family: Brooklyn, serif;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #f5e3e3;
+  text-decoration: none;
+  display: block;
+}
+
+.header__navigation-item--mobile>a {
+  padding: 4px;
+  border-bottom: 1px solid #f5e3e3;
+}
+
+.header__sub-navigation--mobile {
+  padding-left: 36px;
+  margin-top: 24px;
+  list-style: none;
+}
+
+.header__sub-navigation-item--mobile {
+  margin-top: 24px;
+}
+
+.header__logo {
+  font-family: Brooklyn, serif;
+  font-size: 1.75rem;
+  font-weight: 300;
+  color: #f5e3e3;
+}
+
+.header__logo-line1 {
+  margin-left: 1.25rem;
+}
+
+.header__logo-line1 span {
+  font-family: Jellyka Delicious Cake, serif;
+  margin-right: 8px;
+}
+
+.header__logo-line2 span {
+  font-family: Jellyka Delicious Cake, serif;
+  margin-right: 8px;
+}
+
+.header__logo-line2 img {
+  max-width: 32px;
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
+  margin-left: 4px;
+}
+
+.header__navigation {
+  list-style-type: none;
+  padding-left: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.header__navigation-button {
+  background-color: #f1282f;
+  border-radius: 4px;
+  border: 1px solid #f5e3e3;
+  padding: 8px 20px;
+}
+
+.header__navigation-item a, .header__navigation-item {
+  text-decoration: none;
+  font-family: Brooklyn, serif;
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: #f5e3e3;
+  display: inline-block;
+  position: relative;
+}
+
+.header__sub-navigation {
+  position: absolute;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 240px;
+  background-color: #201515;
+  top: 237%;
+  left: 50%; /* điểm giữa của menu cha */
+  transform: translateX(-50%); /* căn giữa hoàn hảo */
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.header__sub-navigation-item {
+  padding: 12px 16px;
+}
+
+.header__navigation-item:hover .header__sub-navigation {
+  visibility: visible;
+  opacity: 1;
+}
+
+.header__sub-navigation::before {
+  content: "";
+  position: absolute;
+  top: -40px;        
+  left: 0;
+  width: 100%;
+  height: 50px; 
+  background: transparent; 
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .header__menu--mobile {
+    display: block;
+  }
+
+  .header__navigation--mobile {
+    display: block;
+  }
+
+  .header__navigation-item {
+    display: none;
+  }
+
+  .header__navigation-item:last-child {
+    display: block;
+  }
+}

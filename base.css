@@ -1,0 +1,66 @@
+@font-face {
+  font-family: Jellyka Delicious Cake;
+  src: url("./assets/fonts/jellyka_delicious_cake/Jellyka_Delicious_Cake.ttf");
+}
+
+@font-face {
+  font-family: Brooklyn;
+  src: url("./assets/fonts/brooklyn/brooklyn-brooklyn-light-100.ttf");
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Brooklyn;
+  src: url("./assets/fonts/brooklyn/brooklyn-brooklyn-thin-200.ttf");
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Brooklyn;
+  src: url("./assets/fonts/brooklyn/brooklyn-brooklyn-regular-400.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: Brooklyn;
+  src: url("./assets/fonts/brooklyn/brooklyn-brooklyn-medium-500.ttf");
+  font-weight: 500;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+}
+
+/* Desktop */
+.wrapper {
+  padding: 0 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .wrapper {
+    padding: 0 40px;
+  }
+
+  html {
+    font-size: 87.5%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .wrapper {
+    padding: 0 15px;
+  }
+
+  html {
+    font-size: 75%;
+  }
+}
